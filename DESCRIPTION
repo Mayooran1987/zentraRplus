@@ -1,0 +1,55 @@
+Package: zentraRplus
+Type: Package
+Title: Ecohydrology, QA/QC, Modeling, and Governance for ZENTRA
+Version: 0.2.0
+Authors@R: c(
+    person(
+      "Mayooran", "Thevaraja",
+      email = "mayooran@eng.jfn.ac.lk",
+      role = c("aut", "cre")
+    )
+  )
+Description: Extends the 'zentraR' package with 50+ functions for environmental
+    sensor data engineering, ecohydrology, modeling, and reproducible
+    operations. Core capabilities include automated QA/QC flagging (range,
+    spike, and flatline checks), gap detection and imputation, standardized
+    unit conversion, drift calibration, temporal aggregation, soil profile
+    depth integration, agronomic and bioclimatic indices (VPD, GDD, dew point,
+    heat index), UV/AQI classification, short-term Gumbel return-level
+    analysis, and anomaly detection. Storage and reporting tools cover
+    'Parquet', 'DuckDB', and 'SQLite' backends, provenance snapshots, schema
+    validation, 'GeoJSON' and 'NetCDF' exports, diagnostic plots, WMO weather
+    code lookups, fleet health summaries, structured alerting, activity
+    advisories, and sync scheduling. Advanced research modules add daily soil
+    water balance closure, field capacity estimation, wetting-front velocity,
+    root-zone depletion, thermal diffusivity, moisture forecasting, hybrid
+    diurnal-bias and persistence NWP forecast calibration, CUSUM changepoints,
+    multivariate anomaly detection and imputation, IDW spatial interpolation,
+    virtual sensors, optimal logger placement, network harmonization,
+    'Open-Meteo' and 'RainViewer' API integration, event segmentation,
+    uncertainty budgets, audit trails, battery remaining useful life (RUL),
+    sync diffs, and FAIR data packaging.
+URL: https://github.com/Mayooran1987/zentraRplus
+BugReports: https://github.com/Mayooran1987/zentraRplus/issues
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.2
+Config/testthat/edition: 3
+Imports:
+    stats,
+    utils,
+    graphics,
+    tools
+Suggests:
+    zentraR,
+    testthat (>= 3.0.0),
+    ggplot2,
+    arrow,
+    DBI,
+    duckdb,
+    RSQLite,
+    jsonlite,
+    httr2,
+    rmarkdown,
+    knitr

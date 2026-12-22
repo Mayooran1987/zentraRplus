@@ -1,0 +1,7 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^README\.Rmd$
+^LICENSE\.md$
+^docs$
+^packtest\.R$
+^zentraRplus_0\.2\.0\.pdf$
