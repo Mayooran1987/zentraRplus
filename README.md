@@ -2,7 +2,7 @@
 
 <!-- badges: start -->
 [![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT) [![R](https://github.com/Mayooran1987/zentraRplus/actions/workflows/r.yml/badge.svg)](https://github.com/Mayooran1987/zentraRplus/actions/workflows/r.yml)
 <!-- badges: end -->
 
 **Ecohydrology, QA/QC, Modeling, and Governance for ZENTRA**
